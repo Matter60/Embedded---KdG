@@ -1,0 +1,12 @@
+extern void enableLed(int lednumber);
+extern void enableLeds(uint8_t ledmask);
+extern void enableAllLeds(void);
+extern void lightUpLed(int lednumber);
+extern void lightUpLeds(uint8_t ledmask);
+extern void lightUpAllLeds(void);
+extern void lightDownLed(int lednumber);
+extern void lightDownLeds(uint8_t ledmask);
+extern void lightDownAllLeds(void);
+extern void dimLed(int lednumber, int percentage, int duration);
+extern void fadeInLed(int lednumber, int duration);
+extern void toggleLed(int lednumber);

@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "led.h": "c",
+        "button.h": "c",
+        "stdlib.h": "c"
+    }
+}
